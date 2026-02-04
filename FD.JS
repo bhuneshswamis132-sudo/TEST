@@ -87,18 +87,18 @@
 
 // 5! = 5 * 4! =120
 
-// function recursion(n){
+function recursion(n){
 
-//     //base case
-//     if(n==0){
-//         return 0
+    //base case
+    if(n==0){
+        return 0
 
-//     }
-//     //recursive case
-//    return n + recursion(n-1)
+    }
+    //recursive case
+   return n + recursion(n-1)
 
-// }
-// recursion(5)
+}
+recursion(5)
 
 
 
